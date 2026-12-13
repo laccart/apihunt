@@ -1,0 +1,15 @@
+# required
+requests>=2.28
+
+# recommended -- much more reliable link/script extraction than the regex
+# fallback, and needed by every test lab in tests/
+beautifulsoup4>=4.11
+
+# optional -- only for --browser (records the app's real requests + loads
+# its lazy chunks in a real headless Chromium). Not needed otherwise.
+#   pip install playwright && python -m playwright install chromium
+# playwright>=1.40
+
+# dev / test only
+flask>=2.3
+pytest>=7.0
